@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# personal draft, not part of the project
+LINKEDIN_POST.md
